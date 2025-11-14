@@ -1,0 +1,6 @@
+order_id,user_id,order_date,status,total_amount
+1001,1,2024-09-01,completed,34.48
+1002,2,2024-09-02,completed,51.49
+1003,3,2024-09-03,canceled,9.99
+1004,1,2024-09-05,completed,9.99
+1005,4,2024-09-07,completed,26.25

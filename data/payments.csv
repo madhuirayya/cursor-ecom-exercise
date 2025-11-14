@@ -1,0 +1,6 @@
+payment_id,order_id,payment_date,amount,payment_method,payment_status
+9001,1001,2024-09-01,34.48,card,successful
+9002,1002,2024-09-02,51.49,upi,successful
+9003,1003,2024-09-03,9.99,card,refunded
+9004,1004,2024-09-05,9.99,netbanking,successful
+9005,1005,2024-09-07,26.25,card,successful
